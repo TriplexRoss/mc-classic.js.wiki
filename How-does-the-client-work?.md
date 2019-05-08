@@ -1,0 +1,4 @@
+Here's my understandings of how a player joins or creates a server.
+1. User opens up https://classic.minecraft.net or their shared link for the game
+2. A REST API is used to initialize the player
+3. A separate websocket is used to update blocks, entities, and other parts of the world.
